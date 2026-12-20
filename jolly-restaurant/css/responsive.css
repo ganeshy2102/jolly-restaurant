@@ -1,0 +1,202 @@
+/* ==========================================================================
+   Jolly Bar & Restaurant — Responsive Breakpoints
+   Optimized for 360px, 390px, 768px, 1024px, 1440px, and 1920px viewports
+   ========================================================================== */
+
+/* Tablet & Small Laptop (<= 1120px) */
+@media (max-width: 1120px) {
+  .menu-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.85rem 1.25rem;
+  }
+}
+
+/* Tablet Portrait (<= 1024px) */
+@media (max-width: 1024px) {
+  .visit-grid {
+    grid-template-columns: 1fr;
+    gap: 3rem;
+  }
+
+  .map-frame {
+    aspect-ratio: 16 / 10;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1.2fr 1fr 1fr;
+    gap: 2rem;
+  }
+}
+
+/* Tablet Narrow (<= 880px) */
+@media (max-width: 880px) {
+  .menu-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.75rem 1.25rem;
+  }
+
+  .nav-group {
+    gap: 1.25rem;
+  }
+}
+
+/* Mobile (<= 767px) */
+@media (max-width: 767px) {
+  :root {
+    --header-height: 68px;
+  }
+
+  /* Header switches to centered wordmark + right minimal hamburger */
+  .nav-group {
+    display: none;
+  }
+
+  .site-header__inner {
+    grid-template-columns: 44px 1fr 44px;
+    gap: 0.5rem;
+  }
+
+  .site-header__inner::before {
+    content: "";
+    width: 44px;
+    height: 44px;
+  }
+
+  .brand-logo {
+    justify-self: center;
+  }
+
+  .header-right {
+    justify-content: flex-end;
+    padding-left: 0;
+  }
+
+  .menu-toggle {
+    display: inline-flex;
+  }
+
+  /* Optimize hero image framing for portrait mobile screens */
+  .hero {
+    padding-top: calc(var(--header-height) + 1.5rem);
+    padding-bottom: 5.5rem;
+  }
+
+  .hero__image {
+    object-position: center 36%;
+  }
+
+  .hero__title {
+    font-size: clamp(2.25rem, 9.5vw, 3rem);
+    margin-bottom: 1.85rem;
+  }
+
+  .hero__actions {
+    flex-direction: column;
+    width: 100%;
+    max-width: 280px;
+    margin-inline: auto;
+  }
+
+  .hero__actions .btn {
+    width: 100%;
+  }
+
+  .menu-search {
+    width: 100%;
+  }
+
+  .menu-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.5rem 0.9rem;
+  }
+
+  .menu-card__title {
+    font-size: 1.08rem;
+  }
+
+  .reviews-list {
+    grid-template-columns: 1fr;
+  }
+
+  .visit-actions {
+    flex-direction: column;
+  }
+
+  .visit-actions .btn {
+    width: 100%;
+  }
+
+  .map-frame {
+    aspect-ratio: 4 / 3;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  /* Reserve bottom clearance so fixed mobile bar never covers footer content */
+  .site-footer {
+    padding-bottom: calc(6.25rem + env(safe-area-inset-bottom));
+  }
+
+  /* Fixed Bottom Mobile Contact Bar */
+  .mobile-bottom-bar {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 85;
+    display: grid;
+    grid-template-columns: 1fr 1.25fr;
+    gap: 0.65rem;
+    padding: 0.7rem var(--gutter) calc(0.7rem + env(safe-area-inset-bottom));
+    background-color: var(--bg-bottom-bar);
+    border-top: 1px solid var(--border);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+  }
+
+  .mobile-bar-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    min-height: 46px;
+    padding: 0.6rem 1rem;
+    border-radius: 9999px;
+    font-size: 0.875rem;
+    font-weight: 500;
+    letter-spacing: 0.02em;
+    transition: background-color var(--transition-fast), opacity var(--transition-fast);
+  }
+
+  .mobile-bar-btn--call {
+    border: 1px solid var(--border-strong);
+    color: var(--text);
+  }
+
+  .mobile-bar-btn--directions {
+    background-color: var(--gold);
+    border: 1px solid var(--gold);
+    color: var(--ink-on-gold);
+  }
+}
+
+/* Narrow Smartphones (<= 419px, e.g., 360px and 390px) */
+@media (max-width: 419px) {
+  .menu-grid {
+    grid-template-columns: 1fr;
+    gap: 1.75rem;
+  }
+
+  .menu-card__title {
+    font-size: 1.25rem;
+  }
+
+  .wordmark {
+    font-size: 1.15rem;
+    letter-spacing: 0.28em;
+    text-indent: 0.28em;
+  }
+}

@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Jolly Bar &amp; Restaurant | Pallipadu, Nellore</title>
+  <meta name="description" content="Jolly Bar &amp; Restaurant on Kotha Kaluva – Pallipadu Road, Kottha Kaluva, Sarvepalli, Pallipadu, Andhra Pradesh 524002. View our authentic food menu, prices, contact number, and Google Maps directions.">
+  <meta name="robots" content="index, follow">
+  <meta name="color-scheme" content="dark light">
+  <meta name="theme-color" content="#101010" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#F5F1E8" media="(prefers-color-scheme: light)">
+
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:type" content="restaurant">
+  <meta property="og:title" content="Jolly Bar &amp; Restaurant | Pallipadu, Nellore">
+  <meta property="og:description" content="Dine-in restaurant on Kotha Kaluva – Pallipadu Road, Pallipadu, Andhra Pradesh. Explore our menu, prices, and Google Maps directions.">
+  <meta property="og:image" content="assets/images/hero/hero-interior.jpg">
+  <meta property="og:locale" content="en_IN">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Jolly Bar &amp; Restaurant | Pallipadu, Nellore">
+  <meta name="twitter:description" content="Dine-in restaurant in Pallipadu, Nellore, Andhra Pradesh. View food menu, prices, contact details, and directions.">
+
+  <!-- Custom JOLLY Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+
+  <!-- Google Fonts: Bodoni Moda (Headings) & DM Sans (Body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;0,6..96,600;1,6..96,400&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&display=swap" rel="stylesheet">
+
+  <!-- Preload Hero Image -->
+  <link rel="preload" as="image" href="assets/images/hero/hero-interior.jpg" fetchpriority="high">
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+
+  <!-- Verified Local Restaurant Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "name": "Jolly Bar & Restaurant",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Kotha Kaluva – Pallipadu Road, Kottha Kaluva, Radhakrishnan Colony, Sarvepalli",
+      "addressLocality": "Pallipadu",
+      "addressRegion": "Andhra Pradesh",
+      "postalCode": "524002",
+      "addressCountry": "IN"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 14.4680104,
+      "longitude": 80.0373396
+    },
+    "telephone": "+919866213736",
+    "hasMap": "https://www.google.com/maps/dir/?api=1&destination=14.4680104%2C80.0373396",
+    "acceptsReservations": "False"
+  }
+  </script>
+</head>
+<body>
+  <!-- Skip Link for Keyboard Accessibility -->
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Opening Logo Reveal Veil -->
+  <div class="intro-veil" id="intro-veil" aria-hidden="true">
+    <div class="intro-veil__brand">
+      <span class="wordmark wordmark--intro">JOLLY</span>
+      <span class="intro-veil__rule"></span>
+    </div>
+  </div>
+
+  <!-- Transparent Navigation Header -->
+  <header class="site-header" id="site-header">
+    <div class="site-header__inner">
+      <!-- Left Desktop Navigation: Home | About | Menu -->
+      <nav class="nav-group nav-group--left" aria-label="Primary left navigation">
+        <a href="#hero" class="nav-link">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#menu" class="nav-link">Menu</a>
+      </nav>
+
+      <!-- Centered Original Typography Logo -->
+      <a href="#hero" class="brand-logo" aria-label="Jolly Bar &amp; Restaurant — Back to top">
+        <span class="wordmark">JOLLY</span>
+      </a>
+
+      <!-- Right Desktop Navigation + Mobile Menu Trigger -->
+      <div class="header-right">
+        <nav class="nav-group nav-group--right" aria-label="Primary right navigation">
+          <a href="#reviews" class="nav-link">Reviews</a>
+          <a href="#contact" class="nav-link">Contact</a>
+        </nav>
+
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="mobile-menu"
+        >
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+            <line x1="3" y1="7" x2="21" y2="7"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="17" x2="21" y2="17"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Full-Screen Mobile Navigation Overlay -->
+  <div
+    class="mobile-menu"
+    id="mobile-menu"
+    role="dialog"
+    aria-modal="true"
+    aria-label="Site navigation"
+    aria-hidden="true"
+    hidden
+  >
+    <div class="mobile-menu__header">
+      <span class="wordmark">JOLLY</span>
+      <button
+        type="button"
+        class="menu-close"
+        id="menu-close"
+        aria-label="Close navigation menu"
+      >
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+
+    <nav class="mobile-menu__nav" aria-label="Mobile navigation">
+      <a href="#hero" class="mobile-menu__link">Home</a>
+      <a href="#about" class="mobile-menu__link">About</a>
+      <a href="#menu" class="mobile-menu__link">Menu</a>
+      <a href="#reviews" class="mobile-menu__link">Reviews</a>
+      <a href="#contact" class="mobile-menu__link">Contact</a>
+    </nav>
+
+    <div class="mobile-menu__footer">
+      <a href="tel:+919866213736" class="mobile-menu__phone" id="mobile-menu-phone">
+        <svg class="icon icon--sm" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+        </svg>
+        <span>+91 98662 13736</span>
+      </a>
+      <p>Kotha Kaluva &ndash; Pallipadu Road, Pallipadu, Andhra Pradesh, 524002</p>
+    </div>
+  </div>
+
+  <!-- Main Content -->
+  <main id="main-content">
+    <!-- 1. Cinematic Full-Screen Homepage Hero -->
+    <section class="hero" id="hero" aria-label="Jolly Bar &amp; Restaurant">
+      <div class="hero__media">
+        <img
+          src="assets/images/hero/hero-interior.jpg"
+          alt="Atmospheric evening restaurant dining room with warm pendant lighting"
+          class="hero__image"
+          width="1920"
+          height="1080"
+          loading="eager"
+          decoding="async"
+          fetchpriority="high"
+        >
+        <div class="hero__scrim" aria-hidden="true"></div>
+      </div>
+
+      <div class="hero__content">
+        <h1 class="hero__title">Jolly Bar &amp; Restaurant</h1>
+        <div class="hero__actions">
+          <a
+            href="https://www.google.com/maps/dir/?api=1&amp;destination=14.4680104%2C80.0373396"
+            class="btn btn--gold"
+            target="_blank"
+            rel="noopener noreferrer"
+            data-directions-link
+          >
+            <svg class="icon icon--sm" viewBox="0 0 24 24" aria-hidden="true">
+              <polygon points="3 11 22 2 13 21 11 13 3 11"></polygon>
+            </svg>
+            <span>Get Directions</span>
+          </a>
+          <a href="#menu" class="btn btn--outline-light">
+            <span>Explore Menu</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. About Section -->
+    <section class="section section--about" id="about" aria-labelledby="about-heading">
+      <div class="container container--narrow">
+        <div class="section-header reveal">
+          <p class="section-eyebrow">About</p>
+          <h2 class="section-title" id="about-heading">A welcoming table for Indian &amp; Andhra dining in Pallipadu.</h2>
+        </div>
+
+        <div class="about__body reveal" id="about-copy">
+          <p>
+            Situated along Kotha Kaluva &ndash; Pallipadu Road in Pallipadu, Jolly Bar &amp; Restaurant is a dine-in establishment serving freshly prepared Indian and Andhra-style curries, starters, egg specialities, fried rice, and rotis.
+          </p>
+          <p>
+            Designed for relaxed meals with family and friends, our kitchen focuses on bold regional spices, hearty portions, and warm hospitality.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Food Menu Section -->
+    <section class="section section--menu" id="menu" aria-labelledby="menu-heading">
+      <div class="container">
+        <div class="menu-top reveal">
+          <div class="section-header">
+            <p class="section-eyebrow">Food Menu</p>
+            <h2 class="section-title" id="menu-heading">From the Kitchen</h2>
+          </div>
+
+          <!-- Dish Search Bar -->
+          <div class="menu-search">
+            <label for="menu-search-input" class="sr-only">Search dishes by name</label>
+            <svg class="icon icon--sm menu-search__icon" viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+            <input
+              type="search"
+              id="menu-search-input"
+              class="menu-search__input"
+              placeholder="Search dishes by name..."
+              autocomplete="off"
+            >
+            <button
+              type="button"
+              id="menu-search-clear"
+              class="menu-search__clear"
+              aria-label="Clear search"
+              hidden
+            >
+              <svg class="icon icon--sm" viewBox="0 0 24 24" aria-hidden="true">
+                <line x1="18" y1="6" x2="6" y2="18"></line>
+                <line x1="6" y1="6" x2="18" y2="18"></line>
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <!-- Primary Dietary & Secondary Category Filters -->
+        <div class="menu-controls reveal">
+          <div class="menu-filters" role="group" aria-label="Filter menu by dietary type">
+            <button type="button" class="filter-btn is-active" data-dietary="all" aria-pressed="true">
+              All
+            </button>
+            <button type="button" class="filter-btn" data-dietary="veg" aria-pressed="false">
+              <span class="diet-mark diet-mark--veg" aria-hidden="true"></span>
+              <span>Veg</span>
+            </button>
+            <button type="button" class="filter-btn" data-dietary="non-veg" aria-pressed="false">
+              <span class="diet-mark diet-mark--non-veg" aria-hidden="true"></span>
+              <span>Non-Veg</span>
+            </button>
+            <button type="button" class="filter-btn" data-dietary="egg" aria-pressed="false">
+              <span class="diet-mark diet-mark--egg" aria-hidden="true"></span>
+              <span>Egg</span>
+            </button>
+          </div>
+
+          <div class="category-filters" role="group" aria-label="Filter menu by dish category">
+            <button type="button" class="category-btn is-active" data-category="all" aria-pressed="true">
+              All Categories
+            </button>
+            <button type="button" class="category-btn" data-category="Curries" aria-pressed="false">
+              Curries
+            </button>
+            <button type="button" class="category-btn" data-category="Starters" aria-pressed="false">
+              Starters
+            </button>
+            <button type="button" class="category-btn" data-category="Rice Items" aria-pressed="false">
+              Rice Items
+            </button>
+            <button type="button" class="category-btn" data-category="Rotis" aria-pressed="false">
+              Rotis
+            </button>
+            <button type="button" class="category-btn" data-category="Extra Items" aria-pressed="false">
+              Extra Items
+            </button>
+          </div>
+        </div>
+
+        <div class="menu-status-row reveal">
+          <p class="menu-presentation-note" id="menu-presentation-note">
+            All prices are in Indian Rupees (&#8377;).
+          </p>
+          <span class="menu-total-count" id="menu-total-count">Showing 82 dishes</span>
+        </div>
+
+        <!-- Grouped Menu Output Populated via js/menu-data.js -->
+        <div class="menu-sections" id="menu-sections" aria-live="polite">
+          <noscript>
+            <p class="editorial-note">Please enable JavaScript to view, search, and filter the food menu.</p>
+          </noscript>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Customer Reviews Section -->
+    <section class="section section--reviews" id="reviews" aria-labelledby="reviews-heading">
+      <div class="container container--narrow">
+        <div class="section-header reveal">
+          <p class="section-eyebrow">Guest Impressions</p>
+          <h2 class="section-title" id="reviews-heading">Customer Reviews</h2>
+        </div>
+
+        <div class="reviews-panel reveal" id="reviews-container">
+          <p class="reviews-panel__text">
+            Read verified guest feedback and ratings for Jolly Bar &amp; Restaurant directly on Google.
+          </p>
+          <div class="reviews-panel__action">
+            <a
+              href="https://www.google.com/maps/search/?api=1&amp;query=Jolly+Bar+%26+Restaurant+Pallipadu/@14.4680104,80.0373396,17z"
+              class="btn btn--outline"
+              target="_blank"
+              rel="noopener noreferrer"
+              id="google-reviews-link"
+            >
+              <svg class="icon icon--sm" viewBox="0 0 24 24" aria-hidden="true">
+                <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+              </svg>
+              <span>Read Reviews on Google</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Opening Hours & Contact Section -->
+    <section class="section section--visit" id="contact" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="visit-grid">
+          <!-- Left Column: Business Details & Opening Hours -->
+          <div class="visit-details">
+            <div class="section-header reveal">
+              <p class="section-eyebrow">Visit &amp; Contact</p>
+              <h2 class="section-title" id="contact-heading">Jolly Bar &amp; Restaurant</h2>
+            </div>
+
+            <!-- Contact Info Block -->
+            <div class="info-block reveal">
+              <div class="info-row">
+                <svg class="icon info-row__icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+                <div>
+                  <span class="info-label">Address</span>
+                  <address class="info-value" id="business-address">
+                    Kotha Kaluva &ndash; Pallipadu Road, Kottha Kaluva, Radhakrishnan Colony, Sarvepalli, Pallipadu, Andhra Pradesh, India &ndash; 524002
+                  </address>
+                </div>
+              </div>
+
+              <div class="info-row">
+                <svg class="icon info-row__icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                </svg>
+                <div>
+                  <span class="info-label">Mobile</span>
+                  <p class="info-value" id="business-phone-text">
+                    <a href="tel:+919866213736" class="text-link">+91 98662 13736</a>
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Action Buttons -->
+            <div class="visit-actions reveal">
+              <a
+                href="tel:+919866213736"
+                class="btn btn--outline"
+                id="contact-call-btn"
+              >
+                <svg class="icon icon--sm" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                </svg>
+                <span>Call Us</span>
+              </a>
+
+              <a
+                href="https://www.google.com/maps/dir/?api=1&amp;destination=14.4680104%2C80.0373396"
+                class="btn btn--gold"
+                target="_blank"
+                rel="noopener noreferrer"
+                data-directions-link
+              >
+                <svg class="icon icon--sm" viewBox="0 0 24 24" aria-hidden="true">
+                  <polygon points="3 11 22 2 13 21 11 13 3 11"></polygon>
+                </svg>
+                <span>Get Directions</span>
+              </a>
+            </div>
+
+            <!-- Opening & Closing Hours -->
+            <div class="hours-block reveal" id="hours" aria-labelledby="hours-heading">
+              <div class="hours-block__head">
+                <h3 class="hours-block__title" id="hours-heading">Opening Hours</h3>
+              </div>
+              <div id="hours-content">
+                <p class="hours-fallback">
+                  Call us to confirm today&rsquo;s opening hours:
+                  <a href="tel:+919866213736" class="text-link">+91 98662 13736</a>
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Interactive Google Map -->
+          <div class="visit-map reveal">
+            <div class="map-frame">
+              <iframe
+                id="google-map-embed"
+                title="Google Map showing Jolly Bar &amp; Restaurant on Kotha Kaluva – Pallipadu Road, Pallipadu"
+                src="https://maps.google.com/maps?q=14.4680104,80.0373396&amp;z=16&amp;output=embed"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                allowfullscreen
+              ></iframe>
+              <div class="map-fallback" id="map-fallback">
+                <p>Interactive map unavailable in this view.</p>
+                <a
+                  href="https://www.google.com/maps/dir/?api=1&amp;destination=14.4680104%2C80.0373396"
+                  class="btn btn--outline"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  data-directions-link
+                >
+                  Open in Google Maps
+                </a>
+              </div>
+            </div>
+            <p class="map-caption">
+              Coordinates: 14.4680104&deg; N, 80.0373396&deg; E &middot;
+              <a
+                href="https://www.google.com/maps/dir/?api=1&amp;destination=14.4680104%2C80.0373396"
+                class="text-link"
+                target="_blank"
+                rel="noopener noreferrer"
+                data-directions-link
+              >Open route in Google Maps</a>
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Minimal Editorial Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#hero" class="wordmark wordmark--footer" aria-label="Jolly Bar &amp; Restaurant">JOLLY</a>
+          <p class="footer-address">
+            Kotha Kaluva &ndash; Pallipadu Road,<br>
+            Kottha Kaluva, Radhakrishnan Colony, Sarvepalli,<br>
+            Pallipadu, Andhra Pradesh, India &ndash; 524002
+          </p>
+        </div>
+
+        <nav class="footer-nav" aria-label="Footer navigation">
+          <span class="footer-heading">Explore</span>
+          <a href="#hero">Home</a>
+          <a href="#about">About</a>
+          <a href="#menu">Menu</a>
+          <a href="#reviews">Reviews</a>
+          <a href="#contact">Contact</a>
+        </nav>
+
+        <div class="footer-contact">
+          <span class="footer-heading">Visit &amp; Contact</span>
+          <p id="footer-phone">Mobile: <a href="tel:+919866213736" class="text-link">+91 98662 13736</a></p>
+          <a
+            href="https://www.google.com/maps/dir/?api=1&amp;destination=14.4680104%2C80.0373396"
+            class="text-link"
+            target="_blank"
+            rel="noopener noreferrer"
+            data-directions-link
+          >Google Maps Directions</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="current-year">2026</span> Jolly Bar &amp; Restaurant. All rights reserved.</p>
+        <p class="footer-note">Dine-in Restaurant &middot; Pallipadu, Andhra Pradesh</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Fixed Mobile Bottom Contact Bar -->
+  <div class="mobile-bottom-bar" id="mobile-contact-bar" role="region" aria-label="Quick contact actions">
+    <a
+      href="tel:+919866213736"
+      class="mobile-bar-btn mobile-bar-btn--call"
+      id="mobile-call-btn"
+    >
+      <svg class="icon icon--sm" viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+      </svg>
+      <span>Call Us</span>
+    </a>
+
+    <a
+      href="https://www.google.com/maps/dir/?api=1&amp;destination=14.4680104%2C80.0373396"
+      class="mobile-bar-btn mobile-bar-btn--directions"
+      target="_blank"
+      rel="noopener noreferrer"
+      data-directions-link
+    >
+      <svg class="icon icon--sm" viewBox="0 0 24 24" aria-hidden="true">
+        <polygon points="3 11 22 2 13 21 11 13 3 11"></polygon>
+      </svg>
+      <span>Get Directions</span>
+    </a>
+  </div>
+
+  <!-- Scripts -->
+  <script src="js/business-data.js"></script>
+  <script src="js/menu-data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
